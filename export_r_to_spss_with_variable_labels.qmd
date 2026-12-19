@@ -22,7 +22,7 @@ format:
             caption: "Source Code"
 number-sections: false
 appendix-style: plain
-engine: jupyter
+engine: knitr
 knitr:
     opts_knit:
         root.dir: "./"
@@ -36,11 +36,10 @@ This tutorial uses the R programming language [@Rlang2019].  All of the files ne
 
 # Libraries
 
-The libraries <i>knitr</i>, <i>bookdown</i>, and <i>kableExtra</i> generate the HTML output [@knitr; @bookdown; @kableExtra].  We use the <i>Hmisc</i> library to set variable labels and the <i>foreign</i> library to export the data to SPSS [@Hmisc; @foreign].  The <i>ggplot2</i> library is loaded for the example data set that is used [@ggplot2].
+The libraries <i>knitr</i> and <i>kableExtra</i> generate the HTML output [@knitr; @kableExtra].  We use the <i>Hmisc</i> library to set variable labels and the <i>foreign</i> library to export the data to SPSS [@Hmisc; @foreign].  The <i>ggplot2</i> library is loaded for the example data set that is used [@ggplot2].
 
 ```{r libraries, eval = TRUE, echo = TRUE, results = TRUE, warning = FALSE, message = FALSE}
 library("knitr")
-library("bookdown")
 library("kableExtra")
 library("Hmisc")
 library("foreign")

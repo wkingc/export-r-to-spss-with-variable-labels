@@ -1,0 +1,22 @@
+{
+  "name": "R to SPSS tutorial",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "vscode",
+  "containerEnv": {
+    "RENV_PATHS_LIBRARY": "/home/vscode/renv-library"
+  },
+  "postCreateCommand": "MAKEFLAGS=-j2 Rscript -e 'renv::restore(prompt = FALSE)'",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "HTML preview" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "openai.chatgpt",
+        "quarto.quarto",
+        "ms-vscode.live-server"
+      ]
+    }
+  }
+}
